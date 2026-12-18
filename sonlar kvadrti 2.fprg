@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="sonlar kvadrti 2"/>
+        <attribute name="authors" value="DASTON_325_4_3"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-18 05:22:27 TK"/>
+        <attribute name="created" value="REFTVE9OXzMyNV80XzM7REVTS1RPUC1GSUhGMUpQOzIwMjYtMTItMTg7MDU6MjA6NTkgVEs7MzM1OQ=="/>
+        <attribute name="edited" value="REFTVE9OXzMyNV80XzM7REVTS1RPUC1GSUhGMUpQOzIwMjYtMTItMTg7MDU6MjI6MjcgVEs7MTszNDY0"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="i" type="Integer" array="False" size=""/>
+            <for variable="i" start="1" end="5" direction="inc" step="1">
+                <output expression="i * 3" newline="True"/>
+            </for>
+        </body>
+    </function>
+</flowgorithm>

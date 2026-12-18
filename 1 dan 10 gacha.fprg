@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="1 dan 10 gacha"/>
+        <attribute name="authors" value="DASTON_325_4_3"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-18 05:16:54 TK"/>
+        <attribute name="created" value="REFTVE9OXzMyNV80XzM7REVTS1RPUC1GSUhGMUpQOzIwMjYtMTItMTg7MDU6MTY6MDggVEs7MzM1OA=="/>
+        <attribute name="edited" value="REFTVE9OXzMyNV80XzM7REVTS1RPUC1GSUhGMUpQOzIwMjYtMTItMTg7MDU6MTY6NTQgVEs7MTszNDY3"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="i" type="Integer" array="False" size=""/>
+            <for variable="i" start="1" end="10" direction="inc" step="1">
+                <output expression="i" newline="True"/>
+            </for>
+        </body>
+    </function>
+</flowgorithm>
